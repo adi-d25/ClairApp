@@ -1,6 +1,6 @@
 # Privacy Policy for Clair
 
-Last updated: [date]
+Last updated: 23/08/2026
 
 Clair does not collect, store, or share any personal data.
 
@@ -12,7 +12,7 @@ transmit your data anywhere.
 ## iCloud Sync (Coming Soon)
 When enabled, iCloud sync will use Apple's CloudKit to sync your data 
 across your own devices via your personal iCloud account. This data 
-is encrypted and managed entirely by Apple — Clair's developer has no 
+is encrypted and managed entirely by Apple. Clair's developer has no 
 access to it.
 
 ## Third-Party Services
